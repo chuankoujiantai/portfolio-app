@@ -29,3 +29,6 @@ https://pekosave.vercel.app/
 - GitHub
 - Vercel
 
+## アプリのスクリーンショット
+
+![PekoSaveのアプリ画面](./app-screenshot.png)
